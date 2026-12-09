@@ -1,6 +1,6 @@
 # DQMWWExpBooster
 
-Multiplies the EXP your party earns from battles in **DRAGON QUEST MONSTERS: The Withered World** (PC / Steam). The default is **2x**, and you can switch multipliers in game with hotkeys. Keys and multipliers are fully configurable.
+Multiplies the EXP your party earns from battles in **DRAGON QUEST MONSTERS: The Withered World** (PC / Steam). The default is **2x**, and you can switch multipliers on the fly in game with hotkeys. Keys and multipliers are fully configurable in the mod's config file.
 
 ## Requirements
 
@@ -67,7 +67,7 @@ show_text = yes
 - Changing `default` takes effect on the next launch.
 - Delete the file to get the defaults back. Updating the mod never overwrites it.
 
-## Uninstall Instructions
+## Uninstall
 
 Delete these from `DragonQuestMonsters4\Binaries\Win64\ue4ss\`:
 
@@ -81,7 +81,7 @@ No game files are modified, so removing the mod fully restores normal EXP.
 
 ## Compatibility
 
-Works alongside **ScoutBoost** and **Enemy HP Display**.
+Works alongside **[ScoutBoost](https://github.com/shoe7ess/DQMScoutBoost)** and **[Enemy HP Display](https://github.com/shoe7ess/DQM2HealthBarMod)**.
 
 ## Troubleshooting
 
