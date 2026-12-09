@@ -26,10 +26,12 @@ To update, extract the new zip over the old one. Your settings and chosen multip
 | **Shift + F3** | 3x EXP |
 | **Shift + F4** | 5x EXP |
 | **Shift + F5** | 10x EXP |
+| **Shift + F6** | 20x EXP |
 | **F7** | Toggle the boost on/off |
 
 - Changes take effect within about 2 seconds and apply to the next battle.
 - Choosing a multiplier also turns the boost on if it was off.
+- The current multiplier appears in white in the top-left corner for 3 seconds, then fades out.
 - Your choice is saved and kept after a restart.
 - Turning the boost off restores the game's original EXP values.
 
@@ -37,12 +39,16 @@ To update, extract the new zip over the old one. Your settings and chosen multip
 
 The first time the game runs with the mod, it creates `ue4ss\DQMWWExpBooster_keys.ini`. Edit it and restart the game:
 
-## Confuration File Ini Options:
+## Configuration File Ini Options:
+```ini
 ; multiplier used until you pick one with a key
 default = 2x
 
 ; turns the boost on/off ("none" leaves it unbound)
 toggle = F7
+
+; show the current multiplier in the top-left corner when it changes (yes / no)
+show_text = yes
 
 ; multiplier = key   (add, remove or change lines freely; 1x to 100x)
 1.5x = SHIFT+F1
@@ -50,12 +56,14 @@ toggle = F7
 3x   = SHIFT+F3
 5x   = SHIFT+F4
 10x  = SHIFT+F5
+20x  = SHIFT+F6
 ```
 
 - **Modifiers:** `SHIFT`, `CTRL`, `ALT`. Combine them with `+`, e.g. `CTRL+ALT+F1`.
 - **Keys:** `F1`–`F12`, `A`–`Z`, `0`–`9`, `NUM_0`–`NUM_9`, `HOME`, `END`, `PAGE_UP`, `PAGE_DOWN`, `INS`, `DEL`, and the arrow keys `UP_ARROW`, `DOWN_ARROW`, `LEFT_ARROW`, `RIGHT_ARROW`. Any UE4SS key name works.
 - **Any multiplier from 1x to 100x**, decimals allowed (e.g. `1.25x = ALT+1`).
 - Mistakes such as an unknown key or the same key used twice are reported in `UE4SS.log`, and that line is skipped.
+- `show_text = no` turns off the on-screen multiplier text.
 - Changing `default` takes effect on the next launch.
 - Delete the file to get the defaults back. Updating the mod never overwrites it.
 

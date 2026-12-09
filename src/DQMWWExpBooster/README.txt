@@ -19,8 +19,9 @@ DEFAULT KEYS
   Shift+F3   3x
   Shift+F4   5x
   Shift+F5   10x
+  Shift+F6   20x
   Changes apply within ~2 seconds to battles started afterwards. Picking a multiplier also turns
-  the boost on. Your choice is saved and kept across restarts.
+  the boost on, and shows it in the top-left corner for 3 seconds. Your choice is saved and kept across restarts.
 
 CHANGING KEYS / MULTIPLIERS
   Edit ue4ss\DQMWWExpBooster_keys.ini (created the first time the game runs with the mod),
@@ -28,6 +29,7 @@ CHANGING KEYS / MULTIPLIERS
 
     default = 2x          ; multiplier used until you pick one
     toggle  = F7          ; on/off key ("none" = unbound)
+    show_text = yes       ; show the multiplier on screen when it changes (yes / no)
     1.5x    = SHIFT+F1    ; multiplier = key, add or remove lines freely (1x - 100x)
     4x      = CTRL+ALT+4
 
